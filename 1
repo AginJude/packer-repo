@@ -1,0 +1,6 @@
+#!/bin/bash
+yum install -y httpd
+systemctl enable httpd
+systemctl start httpd
+
+cp -r /tmp/website-file/* /var/www/html/
